@@ -1,73 +1,27 @@
-# Tensor-Train Accelerated Diffraction Solver  
-### Rigorous Fourier-Space Solution to the 1D Grating Diffraction Problem
+# Fourier Modal Diffraction Li Factorization Rules Convergence and Edge Singularities
 
-This repository contains an implementation supporting the paper:
+## Contents
 
-**"Logarithmically complex rigorous Fourier-space solution to the 1D grating diffraction problem"**
+- `reseaux-diffraction-regles-de-li.pdf` — paper (French): Le piège de Fourier des réseaux de diffraction : règles de factorisation de Li, méthode modale, et où s’arrête vraiment la convergence
+- `rcwa.py` — code reproducing the computations and figures of the paper
 
-The numerical method implemented in this code is the:
+## Running
 
-**Tensor-Train Accelerated Generalised Source Method (TTGSM)**
+Requires Python 3 with NumPy, SciPy and Matplotlib.
 
----
+```bash
+python rcwa.py
+```
 
-## Overview
+Figures and data are written to `./output/`.
 
-Rigorous diffraction modeling is a central problem in computational wave physics and electromagnetics.  
-This repository focuses on the numerical solution of the **1D grating diffraction problem** using a **Fourier-space formulation** accelerated through **tensor-train decomposition**.
+## Status
 
-The implemented approach is designed to provide:
+This repository is being revised: an English version of the paper, convergence studies and extended
+numerical verification are in preparation.
 
-- rigorous Fourier-space resolution
-- reduced computational complexity
-- efficient large-scale harmonic treatment
-- reproducible scientific computation
+## License
 
----
+Code: MIT (see `LICENSE`). Paper: © Koussay Mansouri.
 
-## Method
-
-The core method implemented here is the:
-
-### Tensor-Train Accelerated Generalised Source Method (TTGSM)
-
-This approach combines:
-
-- the **Generalised Source Method**
-- a **rigorous Fourier-space formulation**
-- **tensor-train compression**
-- efficient numerical treatment of large diffraction systems
-
-The objective is to reduce computational cost while preserving the accuracy required for rigorous diffraction analysis.
-
----
-
-## Scientific Context
-
-The simulation of diffraction by periodic structures is relevant in many scientific and engineering domains, including:
-
-- photonics
-- optical engineering
-- wave propagation
-- metamaterials
-- computational electromagnetics
-- spectral numerical analysis
-
-This repository is therefore positioned at the intersection of:
-
-- computational physics
-- numerical methods
-- Fourier spectral methods
-- wave-structure interaction
-
----
-
-## Main Features
-
-- Rigorous treatment of the **1D grating diffraction problem**
-- Fourier-space numerical formulation
-- Tensor-train accelerated operator representation
-- Reduced computational complexity
-- Reproducible implementation supporting scientific research
-
-
+Author: Koussay Mansouri (ORCID 0009-0001-1723-3324)
